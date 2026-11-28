@@ -1,0 +1,42 @@
+work:
+  - company: Amartha
+    years: 2024 to now
+    title: Agentic workflow
+    summary: Helped define how Amartha's teams work with AI agents, from Slack to the tools the agents use.
+    tags: [Agents, MCP]
+  - company: Amartha
+    years: 2024 to now
+    title: Lending, disbursement and repayment systems
+    summary: Keep the systems behind branch lending operations, loan disbursement and customer repayments reliable, and turn field team needs into system changes.
+    tags: [Lending]
+  - company: Midtrans
+    years: 2021 to 2024
+    title: SNAP BI integration
+    summary: Led the integration of Bank Indonesia's SNAP standard into Midtrans, adding payment options and keeping the platform compliant.
+    tags: [Payments, Compliance]
+  - company: Gojek
+    years: 2019 to 2021
+    title: Faster checkout
+    summary: Made checkout load several times faster, which helped more customers finish their payments.
+    tags: [Payments, Performance]
+  - company: Gojek
+    years: 2019 to 2021
+    title: Merchant services
+    summary: Built promotions, invoicing, e-meterai and payment links that brought more merchants onto the platform.
+    tags: [Merchants]
+  - company: Midtrans
+    years: 2016 to 2019
+    title: Fraud detection systems
+    summary: Built a rule-based system that helped the fraud and risk team spot suspicious transactions across millions of daily requests.
+    tags: [Risk]
+personal:
+  - year: "2026"
+    title: Semar
+    url: https://github.com/jancuk/semar
+    summary: Turns a ticket and a code change into tests for APIs, web apps and Android apps that replay with no model call.
+    tags: [Go, Testing]
+  - year: "2026"
+    title: Sinau
+    url: https://home.sinau.dev
+    summary: A bilingual learning app for kids, with worlds for games, math, coding and music, and Kisha, an AI companion that only turns on after a parent approves.
+    tags: [Kids, Education]

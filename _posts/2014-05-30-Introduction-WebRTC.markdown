@@ -3,6 +3,7 @@ layout: post
 title: "WebRTC Introduction"
 date: 2014-05-30 02:06:29
 categories: computer
+description: "Peer-to-peer video, audio and data in the browser, with no plugins."
 ---
 
 What is WebRTC ? WebRTC is an Industry and standards effort to put real-time communciations cappabilites into all browser and make these capabilities APIs (Johnston - API WebRTC). Real Time Communication on WebRTC enables peer to peer video, audio, data communication between web browsers. This allows for video calling, video chat, and peer to peer file sharing.

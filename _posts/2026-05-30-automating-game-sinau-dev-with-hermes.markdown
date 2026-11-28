@@ -3,6 +3,7 @@ layout: post
 title: "Autopilot Game Platform"
 date: 2026-05-30 09:00:00
 categories: computer
+description: "What happens when you give an AI agent a task and get out of the way."
 ---
 
 I wanted to see what happens when you give an AI agent a task and get out of the way.

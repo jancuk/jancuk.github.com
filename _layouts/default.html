@@ -1,39 +1,40 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-  <title>{{ page.title }}</title>
-  <meta name="viewport" content="width=device-width">
-
-  <!-- syntax highlighting CSS -->
-  <link rel="stylesheet" href="/css/site.css">
-  <link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Ubuntu+Mono|Roboto:400,700,300italic">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }}{% else %}Azhar Amir{% endif %}</title>
+  <meta name="description" content="{% if page.description %}{{ page.description | escape }}{% else %}Azhar Amir, software engineer. Projects, writing and contact.{% endif %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-<div>
-  <header class="inner">
-    <nav>
-      <a href="/" class="{% if page.url == '/' %} selected {% endif %}">Home</a>
-      <a href="/other.html" class="{% if page.url == '/other.html' %} selected {% endif %}">Other</a>
-      <a href="/archive.html" class="{% if page.url == '/archive.html' %} selected {% endif %}">Archive</a>
-      <a href="/link.html" class="{% if page.url == '/link.html' %} selected {% endif %}">Link</a>
-    </nav>
-    <div class="pull-right right logo">
-      <div class="name">
-        <a href="/">azhar amir</a><br />
-        <small>
-          <em>software engineer</em>
-        </small>
-      </div>
-      <img class="avatar" src="/images/azhar.jpg" alt="My profile picture" />
+<header class="site-header">
+  <nav class="site-nav wrap" aria-label="Main">
+    <a class="site-name" href="/">Azhar Amir</a>
+    <div class="site-links">
+      <a href="/#projects">Projects</a>
+      <a href="/#writing"{% if page.layout == "post" %} class="is-current"{% endif %}>Writing</a>
+      <a href="/#contact">Contact</a>
     </div>
-    <div class="clear"></div>
-  </header>
-  <div class="clear"></div>
-  {{ content }}
-</div>
+  </nav>
+</header>
+
+{% if page.layout == "post" or page.url == "/" %}{{ content }}{% else %}<main class="wrap site-main legacy">
+{{ content }}
+</main>{% endif %}
+
+<footer class="site-footer">
+  <div class="footer-inner wrap">
+    <span>&copy; 2026 Azhar Amir</span>
+    <span class="footer-links">
+      <a href="https://github.com/jancuk">GitHub</a>
+      <a href="https://twitter.com/azhar_amir">Twitter</a>
+    </span>
+  </div>
+</footer>
 {% include google_analytics.html %}
 </body>
 </html>
