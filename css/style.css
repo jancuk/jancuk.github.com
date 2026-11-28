@@ -1,0 +1,108 @@
+/* Site styles. Fonts: IBM Plex Sans and IBM Plex Mono, loaded in the layout. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#FAFAF9;color:#16181D;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:16px;line-height:1.6;min-height:100vh;overflow-wrap:break-word}
+a{color:#16181D;text-decoration:none}
+a:hover{color:#1F4699}
+a:focus-visible{outline:2px solid #1F4699;outline-offset:2px;border-radius:2px}
+
+.mono{font-family:'IBM Plex Mono',monospace}
+
+/* Layout */
+.wrap{max-width:1040px;margin:0 auto;padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
+
+/* Header */
+.site-header{border-bottom:1px solid #E6E6E3}
+.site-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:14px;padding-bottom:14px}
+.site-name{font-weight:600;font-size:17px;padding:10px 0}
+.site-links{display:flex;flex-wrap:wrap;gap:2px;font-size:15px}
+.site-links a{padding:10px 12px;color:#3D424A}
+.site-links a.is-current{color:#16181D;font-weight:600}
+
+/* Main */
+.site-main{padding-top:0;padding-bottom:0}
+.site-main.legacy{padding-top:32px;padding-bottom:48px}
+
+/* Intro */
+.intro{padding:clamp(40px,6vw,72px) 0 clamp(32px,5vw,48px);display:flex;flex-direction:column;gap:12px}
+.intro h1{margin:0;font-weight:600;font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-0.02em;max-width:760px}
+.intro-links{margin:0;display:flex;flex-wrap:wrap;gap:4px 24px;font-size:16px;font-weight:500}
+.intro-links a{padding:10px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#C9C9C4}
+
+/* Sections */
+.section{padding:0 0 48px;display:flex;flex-direction:column;gap:8px}
+.section h2{margin:0 0 8px;font-weight:600;font-size:22px;letter-spacing:-0.01em}
+.group-label{margin:8px 0 8px;font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;color:#5A606A}
+
+/* Rows (projects and writing) */
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid #E6E6E3}
+.rows.spaced{margin-bottom:28px}
+.rows > li{border-bottom:1px solid #E6E6E3}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 32px;padding:16px 0}
+.rows > li.row{padding:16px 0}
+.row-link{color:#16181D}
+.row-meta{flex:0 0 120px;display:flex;flex-direction:column;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5A606A}
+.row-meta .company{color:#16181D}
+.row-main{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:4px}
+.row-title{font-size:17px;font-weight:600}
+.row-text{font-size:15px;color:#4A4F57;max-width:620px}
+.row-tags{flex:0 1 200px;min-width:0;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.tag{font-size:12.5px;padding:3px 9px;border-radius:999px;background:#F1F1EF;color:#3D424A}
+
+/* Writing list */
+.writing .row{gap:4px 32px;padding:12px 0}
+.writing .row-title{font-weight:500}
+.writing .row-text{max-width:none}
+
+/* Contact */
+.contact{padding:40px 0 48px;border-top:1px solid #16181D;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:flex-end;justify-content:space-between}
+.contact-copy{display:flex;flex-direction:column;gap:10px;max-width:560px}
+.contact h2{margin:0;font-weight:600;font-size:clamp(22px,2.6vw,28px);letter-spacing:-0.01em}
+.contact p{margin:0;color:#4A4F57;font-size:17px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #C9C9C4;font-weight:500}
+.btn-primary{padding:0 18px;background:#16181D;border-color:#16181D;color:#FAFAF9}
+.btn-primary:hover{color:#FAFAF9;background:#1F4699;border-color:#1F4699}
+.btn-primary:focus-visible{outline-color:#16181D}
+
+/* Footer */
+.site-footer{border-top:1px solid #E6E6E3}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:24px;font-size:14px;color:#5A606A}
+.footer-links{display:flex;gap:20px}
+.footer-links a{color:#3D424A}
+
+/* Article */
+.post-main{padding-bottom:96px}
+.post{max-width:680px;margin:0 auto;font-size:18px;line-height:1.75;color:#2A2E35}
+.post-back{display:inline-flex;align-items:center;gap:6px;margin-top:32px;min-height:44px;font-size:14px;color:#5A606A}
+.post-date{margin:32px 0 12px;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5A606A}
+.post-title{margin:0 0 40px;font-weight:600;font-size:clamp(32px,4.4vw,46px);line-height:1.15;letter-spacing:-0.02em;color:#16181D}
+
+.post-body p{margin:0 0 24px}
+.post-body h2{margin:48px 0 16px;font-size:26px;font-weight:600;line-height:1.3;color:#16181D}
+.post-body h3{margin:32px 0 12px;font-size:20px;font-weight:600;color:#16181D}
+.post-body h4,.post-body h5,.post-body h6{margin:24px 0 12px;font-size:18px;font-weight:600;color:#16181D}
+.post-body ul,.post-body ol{margin:0 0 24px;padding-left:24px;display:flex;flex-direction:column;gap:6px}
+.post-body li > ul,.post-body li > ol{margin:6px 0 0}
+.post-body a{color:#1F4699;text-decoration:underline;text-underline-offset:3px}
+.post-body strong{font-weight:600}
+.post-body strong > a{font-weight:600}
+.post-body code{font-family:'IBM Plex Mono',monospace;font-size:15px;background:#EFEFEC;padding:2px 6px;border-radius:4px}
+.post-body pre{margin:0 0 24px;padding:20px 22px;border-radius:10px;background:#EFEFEC;overflow-x:auto;font-family:'IBM Plex Mono',monospace;font-size:14px;line-height:1.7;color:#16181D}
+.post-body pre code{background:none;padding:0;border-radius:0;font-size:inherit}
+.post-body .highlighter-rouge{margin:0 0 24px}
+.post-body .highlighter-rouge pre{margin:0}
+.post-body figure.highlight{margin:0 0 24px}
+.post-body figure.highlight pre{margin:0}
+.post-body blockquote{margin:0 0 24px;padding:0 0 0 20px;border-left:3px solid #C9C9C4;color:#4A4F57;font-style:italic}
+.post-body blockquote > :last-child{margin-bottom:0}
+.post-body img,.post-body iframe,.post-body video{max-width:100%;height:auto}
+.post-body hr{border:0;border-top:1px solid #E6E6E3;margin:40px 0}
+.post-body table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:0 0 24px}
+.post-body th,.post-body td{padding:6px 12px;border:1px solid #E6E6E3;text-align:left}
+
+.post-nav{margin-top:64px;padding-top:24px;border-top:1px solid #E6E6E3;display:flex;flex-direction:column;gap:20px}
+.post-nav-item{display:flex;flex-direction:column;gap:4px}
+.post-nav-label{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5A606A}
+.post-nav a{font-size:20px;font-weight:600;padding:6px 0;color:#16181D}
+.post-nav a:hover{color:#1F4699}
