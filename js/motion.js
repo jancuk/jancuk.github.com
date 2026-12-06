@@ -8,13 +8,13 @@
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var root = document.documentElement;
-  var DUR = 800;
-  var STEP = 80;
+  var DUR = 1200;
+  var STEP = 120;
   var MAX = 6;
 
   var style = document.createElement('style');
   style.textContent =
-    'html.m :where(' + sel + '):not(.in){opacity:0;transform:translateY(14px)}' +
+    'html.m :where(' + sel + '):not(.in){opacity:0;transform:translateY(30px)}' +
     'html.m :where(' + sel + '):not(.done){transition:opacity ' + DUR + 'ms var(--glide,cubic-bezier(.22,1,.36,1)) var(--d,0ms),transform ' + DUR + 'ms var(--glide,cubic-bezier(.22,1,.36,1)) var(--d,0ms)}';
   document.head.appendChild(style);
   root.classList.add('m');
