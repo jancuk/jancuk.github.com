@@ -32,7 +32,7 @@
           { p: 'shinR', period: 2400, amp: 0.75, phase: 0 },
           { p: 'breathe', period: 4200, amp: 1, phase: 0, mod: false }
         ],
-        mod: { period: 13000, depth: 0.6 },
+        mod: { period: 13000, depth: 0.2 },
         impulses: [{ p: 'blink', every: [2800, 6500], attack: 70, hold: 50, release: 120, repeat: 0.15 }],
         gaze: { eye: 90, head: 260, reach: 240, idleAfter: 5000 }
       }
@@ -40,8 +40,8 @@
     initial: 'sit',
     draw: function (p, part) {
       var b = (p.breathe + 1) / 2;
-      part.rot('shinL', -2.5 + 22.5 * p.shinL, 16.6, 39.2);
-      part.rot('shinR', -2.5 + 22.5 * p.shinR, 14, 39.2);
+      part.rot('shinL', -2.5 + 38 * p.shinL, 16.6, 39.2);
+      part.rot('shinR', -2.5 + 38 * p.shinR, 14, 39.2);
       part.set('torso', 'translate(0 39.2) scale(1 ' + part.n(1 + 0.012 * p.breathe) + ') translate(0 -39.2)');
       part.set('head', 'translate(0 ' + part.n(-0.5 * b) + ') rotate(' + part.n(p.headX * 12) + ' 23 19)');
       part.move('face', p.lookX * 2, p.lookY * 1.2);
