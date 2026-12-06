@@ -1,12 +1,5 @@
 :root { --glide: cubic-bezier(.22, 1, .36, 1); }
 
-.m [data-reveal] {
-  opacity: 0;
-  transform: translateY(8px);
-  transition: opacity .6s var(--glide) var(--d, 0ms), transform .6s var(--glide) var(--d, 0ms);
-}
-.m [data-reveal].in { opacity: 1; transform: none; }
-
 @media (hover: hover) {
   [data-dim] > * { transition: opacity .25s ease; }
   [data-dim]:has(> :hover) > :not(:hover) { opacity: .45; }
