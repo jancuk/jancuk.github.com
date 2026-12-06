@@ -106,3 +106,10 @@ a:focus-visible{outline:2px solid #1F4699;outline-offset:2px;border-radius:2px}
 .post-nav-label{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#5A606A}
 .post-nav a{font-size:20px;font-weight:600;padding:6px 0;color:#16181D}
 .post-nav a:hover{color:#1F4699}
+
+/* Motion */
+a{transition:color .2s ease}
+.intro-links a{transition:color .2s ease,text-decoration-color .2s ease}
+.intro-links a:hover{text-decoration-color:currentColor}
+.btn{transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+@media (prefers-reduced-motion:reduce){a,.btn{transition:none}}
