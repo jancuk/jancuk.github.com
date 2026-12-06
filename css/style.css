@@ -113,3 +113,9 @@ a{transition:color .2s ease}
 .intro-links a:hover{text-decoration-color:currentColor}
 .btn{transition:background-color .2s ease,border-color .2s ease,color .2s ease}
 @media (prefers-reduced-motion:reduce){a,.btn{transition:none}}
+
+/* Header character */
+.site-nav{position:relative}
+.site-nav .character{position:absolute;bottom:0;left:clamp(150px,40%,460px);width:48px;--char-fill:#FAFAF9}
+@media (max-width:640px){.site-nav .character{width:31px;left:clamp(120px,40%,460px)}}
+@media (max-width:359px){.site-nav .character{left:auto;right:0}}
